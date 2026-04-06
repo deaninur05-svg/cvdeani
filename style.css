@@ -1,0 +1,165 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MENU */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+    background: #555;
+    border-radius: 5px;
+}
+
+.nav-menu li a.active {
+    background: #00bcd4;
+    border-radius: 5px;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* CONTENT */
+#content {
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* FOTO */
+.profile {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00bcd4;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* HOVER FOTO */
+.profile:hover {
+    transform: scale(1.05);
+}
+
+/* TEKS DALAM CARD */
+.card h2 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #444;
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 0;
+    }
+
+    .nav-menu li {
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+}
+
+/* ========================= */
+/* 🔥 FIX KHUSUS CV WEB 🔥 */
+/* ========================= */
+
+.card.center .subtitle {
+    display: block;
+    width: 100%;
+    text-align: center !important;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+/* ========================= */
+/* 🎓 EDUCATION LIST */
+/* ========================= */
+
+.edu-list {
+    text-align: left;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.edu-list li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #444;
+}

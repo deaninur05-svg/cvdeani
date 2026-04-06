@@ -1,0 +1,16 @@
+<div class="card">
+<h2>Contact</h2>
+<form onsubmit="return validateForm()">
+<input type="text" id="nama" placeholder="Nama"><br>
+<small id="errNama" class="error"></small>
+
+<input type="email" id="email" placeholder="Email"><br>
+<small id="errEmail" class="error"></small>
+
+<textarea id="pesan" placeholder="Pesan"></textarea><br>
+<small id="errPesan" class="error"></small>
+
+<button type="submit">Kirim</button>
+</form>
+<script>loadFormData()</script>
+</div>
